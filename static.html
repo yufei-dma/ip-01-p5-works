@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>几何构成 · 回声之城</title>
+  <style>
+    /* 画布铺满整个窗口：body 不留 margin，overflow 关掉，避免滚动条把画面挤偏 */
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #f2ebdf; }
+    /* p5 生成的 canvas 会追加到 body 末尾，固定在视口内铺满 */
+    canvas { display: block; position: fixed; top: 0; left: 0; }
+    .back-link {
+      position: fixed; left: 18px; bottom: 14px;
+      font: 13px/1 "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: rgba(23, 33, 43, .55); text-decoration: none;
+      letter-spacing: .1em;
+    }
+    .back-link:hover { color: #c1472e; }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">← 返回索引</a>
+  <script src="js/p5.min.js"></script>
+  <script src="js/static-sketch.js"></script>
+</body>
+</html>

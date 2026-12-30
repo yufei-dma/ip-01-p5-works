@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>潮汐场 · 交互动态</title>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #f2ebdf; }
+    /* p5 生成的 canvas 会追加到 body 末尾，固定在视口内铺满 */
+    canvas { display: block; position: fixed; top: 0; left: 0; }
+
+    /* 画面上的说明文字放在 HTML 里，不占用画布，交互一次后自动淡出 */
+    .caption {
+      position: fixed;
+      left: 6vw;
+      top: 8vh;
+      z-index: 3;
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #17212b;
+      pointer-events: none;
+      transition: opacity 1.2s ease;
+    }
+    .caption.is-faded { opacity: 0; }
+    .caption .title {
+      font-size: clamp(26px, 4vw, 46px);
+      font-weight: 600;
+      letter-spacing: .06em;
+    }
+    .caption .sub {
+      margin-top: 14px;
+      font-size: 13px;
+      line-height: 2.1;
+      letter-spacing: .06em;
+      color: rgba(23, 33, 43, .55);
+    }
+    .caption .sub b { color: #c1472e; font-weight: 500; }
+
+    .back-link {
+      position: fixed; left: 18px; bottom: 14px;
+      font: 13px/1 "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: rgba(23, 33, 43, .55); text-decoration: none;
+      letter-spacing: .1em;
+      z-index: 2;
+    }
+    .back-link:hover { color: #c1472e; }
+  </style>
+</head>
+<body>
+  <div class="caption" id="caption">
+    <div class="title">潮汐场</div>
+    <div class="sub">
+      <b>移动鼠标</b> 推开墨点 · <b>单击</b> 落下一圈涟漪<br />
+      <b>1 / 2 / 3</b> 换配色温度 · <b>空格</b> 暂停 · <b>R</b> 复位
+    </div>
+  </div>
+
+  <a class="back-link" href="index.html">← 返回索引</a>
+
+  <script src="js/p5.min.js"></script>
+  <script src="js/dynamic-sketch.js"></script>
+</body>
+</html>
