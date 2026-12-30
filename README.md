@@ -3,6 +3,9 @@
 > p5.js 两份作品：一份静态的几何构成，一份会呼吸的交互粒子场。
 > 作者：杨羽飞（25610113130068）· 数字媒体艺术 · 2026 秋《互动编程》作业一
 
+- 仓库：<https://github.com/yufei-dma/ip-01-p5-works>
+- 在线查看：<https://yufei-dma.github.io/ip-01-p5-works/>
+
 ## 作品
 
 | 页面 | 作品 | 说明 |
@@ -68,7 +71,8 @@ python -m http.server 8000
 npx serve .
 ```
 
-然后访问 <http://localhost:8000>。部署到 GitHub Pages 后直接打开网址即可。
+然后访问 <http://localhost:8000>。也可以直接打开在线版本：
+<https://yufei-dma.github.io/ip-01-p5-works/>。
 
 ## 版权
 
